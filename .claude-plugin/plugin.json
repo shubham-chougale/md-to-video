@@ -1,0 +1,12 @@
+{
+  "name": "md-to-video",
+  "version": "2.0.0",
+  "description": "Turn a markdown file, a researched topic, or a code repository (KT handover or code walkthrough) into a narrated MP4 using only free, local tools (Python, edge-tts, ffmpeg).",
+  "author": {
+    "name": "Shubham Chougale"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/shubham-chougale/md-to-video",
+  "repository": "https://github.com/shubham-chougale/md-to-video",
+  "keywords": ["video", "markdown", "text-to-speech", "narration", "local", "research", "repo", "handover"]
+}

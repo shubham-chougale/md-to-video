@@ -1,0 +1,11 @@
+{
+  "name": "sample-front",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "dependencies": { "express": "^4.19.0" },
+  "devDependencies": { "jest": "^29.0.0" }
+}

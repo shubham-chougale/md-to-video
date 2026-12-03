@@ -1,0 +1,12 @@
+.venv/
+output/
+__pycache__/
+node_modules/
+*.pptx
+!tests/fixtures/*.pptx
+*.pyc
+*_video/
+*.mp4
+*.mp3
+.repo_cache/
+.DS_Store

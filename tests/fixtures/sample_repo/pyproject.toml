@@ -1,0 +1,7 @@
+[project]
+name = "sample-notes"
+version = "0.2.0"
+dependencies = ["flask>=3.0", "requests"]
+
+[project.scripts]
+notes = "app.main:run"

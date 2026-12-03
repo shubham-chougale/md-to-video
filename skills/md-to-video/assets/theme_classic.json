@@ -1,0 +1,11 @@
+{
+  "name": "classic",
+  "width": 1920,
+  "height": 1080,
+  "background": "#FFFFFF",
+  "title_color": "#111827",
+  "text_color": "#374151",
+  "accent_color": "#2563EB",
+  "font_title": "arialbd.ttf",
+  "font_body": "arial.ttf"
+}

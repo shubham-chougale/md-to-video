@@ -1,0 +1,14 @@
+{
+  "name": "md-to-video",
+  "description": "Free, local tools that turn markdown notes, researched topics or code repositories into narrated videos with subtitles.",
+  "owner": {
+    "name": "Shubham Chougale"
+  },
+  "plugins": [
+    {
+      "name": "md-to-video",
+      "source": "./",
+      "description": "Turn a markdown file, a researched topic, or a repo (KT handover or code walkthrough) into a narrated MP4 with subtitles using only free, local tools (Python, edge-tts, ffmpeg)."
+    }
+  ]
+}

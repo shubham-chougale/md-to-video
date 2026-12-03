@@ -1,0 +1,18 @@
+{
+  "name": "default-dark",
+  "style": "brand",
+  "width": 1920,
+  "height": 1080,
+  "background": "#0B1020",
+  "title_color": "#FFFFFF",
+  "text_color": "#E4E8FA",
+  "accent_color": "#6EE7B7",
+  "accent2_color": "#3B82F6",
+  "card_fill": "#131A33",
+  "card_border": "#232C4D",
+  "track_color": "#1B2340",
+  "label": "",
+  "icons": true,
+  "font_title": "arialbd.ttf",
+  "font_body": "arial.ttf"
+}
