@@ -1,6 +1,6 @@
 ---
 name: md-to-video
-description: Turn a markdown or text file, a researched topic, or a code repository into a narrated MP4 video (slides, voiceover, subtitles) with free, local tools. Use for "text to video", "markdown to video", "narrated slides", "turn my notes into a video", an explainer video or voiceover from a document, a video-readiness review of a file, "make a video about <topic>", "research and make a video", "explain this repo", "KT video", "handover video", or "walk me through this function/module".
+description: Converts a markdown or text file, a researched topic, or a code repository into a narrated MP4 video with slides, voiceover and subtitles, using free local tools (Python, edge-tts, ffmpeg). Use when the user asks to turn notes or a document into a video, "markdown to video", "text to video", "narrated slides", "add a voiceover", "make a video about <topic>", "research and make a video", "explain this repo", "KT video", "handover video", or "walk me through this function or module", or wants a video-readiness review of a file.
 ---
 
 # md-to-video
